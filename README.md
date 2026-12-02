@@ -1,8 +1,12 @@
 # Nuguri · 터미널에서 달리는 너구리
 
-맵의 발판을 뛰어다니며 코인을 모으고 적을 피하는 C 콘솔 게임입니다. 고급자료구조 10조에서 황대겸은 점프 중 충돌 판정과 Windows 콘솔의 화면 출력을 개선했습니다.
+플레이어가 사다리를 타고 발판을 뛰어넘으며 코인을 모으는 C 콘솔 게임입니다. 텍스트 맵에 벽·사다리·코인·적의 위치가 들어 있고, 매 프레임 이동과 충돌을 계산해 같은 터미널 화면을 다시 그립니다.
 
-<img src="https://github.com/user-attachments/assets/77b0c9ac-7f80-414b-8705-e51b6a295f6a" width="680" alt="팀이 기록한 Nuguri 스테이지 1 게임 화면">
+적과 부딪히면 생명력이 줄고, 코인을 모으며 다음 스테이지에 도전합니다. 고급자료구조 10조에서 황대겸은 점프하거나 내려올 때 코인과 적을 놓치던 판정, Windows 터미널에서 화면을 출력하는 속도를 개선했습니다.
+
+<a href="docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="Ubuntu에서 직접 빌드하고 조작한 터미널 · 타이틀, 이동과 점프, 스테이지 화면"></a>
+
+[시연 영상 재생 · MP4](docs/demo/walkthrough.mp4) · Ubuntu에서 직접 빌드하고 조작한 터미널 · 타이틀, 이동과 점프, 스테이지 화면
 
 ## 점프할 때 생기던 두 가지 문제
 
@@ -12,6 +16,10 @@
 Windows에서는 한 화면을 그릴 때 출력 호출을 줄이고 타이머로 대기 시간을 처리했습니다. [출력 변경 내역](https://github.com/Gongdang0314/nuguri/commit/2d8d2cf0)
 
 [게임 코드](nuguri.c) · [스테이지 맵](map.txt)
+
+## 실행
+
+Ubuntu와 Windows의 WSL에서 GCC를 사용할 수 있습니다. 맵 파일을 읽을 수 있도록 저장소 루트에서 실행합니다. A·D로 좌우로 이동하고 스페이스로 점프합니다.
 
 ```sh
 gcc nuguri.c -o nuguri
