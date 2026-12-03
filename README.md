@@ -4,7 +4,7 @@
 
 적과 부딪히면 생명력이 줄고, 코인을 모으며 다음 스테이지에 도전합니다. 고급자료구조 10조에서 황대겸은 점프하거나 내려올 때 코인과 적을 놓치던 판정, Windows 터미널에서 화면을 출력하는 속도를 개선했습니다.
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/nuguri@9b82ef74622e4f2877abb9e889499c85de112ac4/docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="Ubuntu에서 직접 빌드하고 조작한 터미널 · 타이틀, 이동과 점프, 스테이지 화면"></a>
+<img src="docs/demo/walkthrough.gif" width="700" alt="Ubuntu에서 직접 빌드하고 조작한 터미널 · 타이틀, 이동과 점프, 스테이지 화면">
 
 [시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/nuguri@9b82ef74622e4f2877abb9e889499c85de112ac4/docs/demo/walkthrough.mp4) · Ubuntu에서 직접 빌드하고 조작한 터미널 · 타이틀, 이동과 점프, 스테이지 화면
 
