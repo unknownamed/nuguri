@@ -4,7 +4,7 @@
 
 <img src="docs/demo/walkthrough.gif" width="560" alt="타이틀에서 시작해 사다리와 점프로 코인을 모으고 출구에서 스테이지 1을 클리어한 뒤, 스테이지 2에서 적에 닿아 하트가 줄어드는 플레이 화면">
 
-[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/nuguri@9b82ef74622e4f2877abb9e889499c85de112ac4/docs/demo/walkthrough.mp4)
+[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/nuguri@d4b69b9c7c6ca84f1ff1bd073e6aee80e8f6bbaa/docs/demo/walkthrough.mp4)
 
 WSL Ubuntu에서 빌드한 실행 파일을 그대로 플레이해 녹화했습니다. 사다리를 오르내리고 점프로 구멍을 건너며 코인 3개(60점)를 모은 뒤, 출구 `E`에 닿아 스테이지 1을 클리어합니다(+100점). 이어서 스테이지 2에서 적 `X`에 닿으면 하트가 줄고 시작 위치로 돌아갑니다.
 
